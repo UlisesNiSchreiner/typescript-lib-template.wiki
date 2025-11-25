@@ -1,8 +1,8 @@
 # TypeScript Library Template — Documentation
 
-Welcome to the official documentation for the **TypeScript Library Template**.
+Documentation for the **TypeScript Library Template**.
 
-This project provides a fully-featured foundation for building high-quality Node + TypeScript libraries, including:
+This project provides a fully-featured foundation for building Node + TypeScript libraries, including:
 
 - ESM + CJS output  
 - Type definitions  
